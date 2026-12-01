@@ -1,4 +1,5 @@
 # The ReCharge: a rechargeable charger that charges itself overnight and leaves your batteries dead.
+# Deterministic by design: the pitch is a fixed constant, so every run writes the same bytes.
 """Write the one-line useless-invention pitch to entry.txt.
 
 The program writes a single deterministic pitch line (no trailing newline)
